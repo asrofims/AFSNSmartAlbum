@@ -1,23 +1,19 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.16
+Version: 1.9.17
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.16 ]
+[ WHAT'S NEW IN 1.9.17 ]
 --------------------------------------------------------------------------------
-* Online Asset Refresh & Connection Recovery: Revalidate online asset discovery
-  without replacing already browsed pages, ordering, or pagination while keeping
-  loaded previews mounted and preserving results during transient failures.
-* Smart Preview Retry & Backoff: Automatically retry failed asset previews with
-  bounded backoff (750 ms / 2 s / 5 s), pause retries while offline, resume
-  automatically on reconnect, and respect provider Retry-After headers when
-  refreshing failed previews.
-* Clearer Connection Diagnostics: Distinguish between No Internet Connection,
-  Asset Service Unavailable, and Asset Service Timed Out states (including on
-  populated catalogs), keep Refresh locked until request completion, and clearly
-  label frame cache statistics as Cached Frames.
+* Preview Card Scroll Compositing: Promote the complete visible Album and Post
+  preview card (bitmap artwork, page edge, and label) onto a unified compositor
+  layer during native scrolling, preventing border or label lag while
+  automatically releasing offscreen layers to keep memory usage bounded.
+* Expanded Scroll & Zoom Regression Coverage: Verified canvas-to-page-edge
+  alignment, card/label geometric stability, and scroll extent preservation
+  across forward/reverse scrolling and lazy mount/unmount cycles.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
