@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.17-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.9.18-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,10 +25,13 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.17
+## Current release highlights — v1.9.18
 
-- **Preview Card Scroll Compositing** — Promote the complete visible Album and Post preview card (bitmap artwork, page edge, and label) onto a unified compositor layer during native scrolling, preventing border or label lag while automatically releasing offscreen layers to keep memory usage bounded.
-- **Expanded Scroll & Zoom Regression Coverage** — Verified canvas-to-page-edge alignment, card/label geometric stability, and scroll extent preservation across forward/reverse scrolling and lazy mount/unmount cycles.
+- **Cross-Project Element Copy & Paste** — Copy frame layouts, decorative frames, shapes, lines, text, icons, and groups across open project tabs as clean editable empty layout slots with automatic unit conversion (`mm`, `cm`, `inch`, `px`), DPI scaling, and Album / Social Media format adaptation.
+- **Photo Swap & Shuffle Crop Preservation** — Preserve manual pan, zoom, and crop rotation when swapping or shuffling photos across frames, keep `Reset Crop` strictly centered, and add a dedicated Pro `Auto Frame` action to re-apply AI face framing on demand.
+- **Pixel-Unit DPI Clarification** — Display a clear `Metadata only (pixel size unchanged)` indicator in New Project and Export Album when working in pixel (`px`) units.
+- **License & Access Security Hardening** — Lock production server origins/credentials, unify entitlement checks with native Rust verification, enforce offline lease and clock-rollback checks, and respect separate Account vs Device license scopes on sign-out.
+- **Export Modal Fixed Preview Pane** — Decoupled the Export dialog's right-hand settings scroll area from the left-hand live preview so scrolling export options no longer shifts the preview pane.
 
 ## Highlights
 
