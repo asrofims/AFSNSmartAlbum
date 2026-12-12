@@ -1,19 +1,30 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.17
+Version: 1.9.18
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.17 ]
+[ WHAT'S NEW IN 1.9.18 ]
 --------------------------------------------------------------------------------
-* Preview Card Scroll Compositing: Promote the complete visible Album and Post
-  preview card (bitmap artwork, page edge, and label) onto a unified compositor
-  layer during native scrolling, preventing border or label lag while
-  automatically releasing offscreen layers to keep memory usage bounded.
-* Expanded Scroll & Zoom Regression Coverage: Verified canvas-to-page-edge
-  alignment, card/label geometric stability, and scroll extent preservation
-  across forward/reverse scrolling and lazy mount/unmount cycles.
+* Cross-Project Element Copy & Paste: Copy frame layouts, decorative frames,
+  shapes, lines, text, icons, and groups across open project tabs as clean
+  editable empty layout slots with automatic unit conversion (mm, cm, inch, px),
+  DPI scaling, and Album / Social Media format adaptation.
+* Photo Swap & Shuffle Crop Preservation: Preserve manual pan, zoom, and crop
+  rotation when swapping or shuffling photos across frames, keep Reset Crop
+  strictly centered, and add a dedicated Pro Auto Frame action to re-apply AI
+  face framing on demand.
+* Pixel-Unit DPI Clarification: Display a clear Metadata only (pixel size
+  unchanged) indicator in New Project and Export Album when working in pixel
+  (px) units.
+* License & Access Security Hardening: Lock production server
+  origins/credentials, unify entitlement checks with native Rust verification,
+  enforce offline lease and clock-rollback checks, and respect separate Account
+  vs Device license scopes on sign-out.
+* Export Modal Fixed Preview Pane: Decoupled the Export dialog's right-hand
+  settings scroll area from the left-hand live preview so scrolling export
+  options no longer shifts the preview pane.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
