@@ -1,25 +1,21 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.19
+Version: 1.9.20
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.19 ]
+[ WHAT'S NEW IN 1.9.20 ]
 --------------------------------------------------------------------------------
-* Multi-Device Account Quota Support (Option B): Added structured handling for
-  dynamic Free and Pro active device limits (HTTP 409 DEVICE_LIMIT_REACHED)
-  without disturbing existing signed-in desktop sessions.
-* Interactive Device Limit Reached Panel: Displays your current active device
-  quota in Settings → License & Account with one-click actions to open Manage
-  Devices (My Account), Upgrade to Pro (for Free accounts when Pro supports more
-  devices), or Try Again.
-* Quick Manage Devices Shortcut: Added a convenient Manage Devices button
-  alongside Sign out in Settings → License & Account for signed-in Google
-  accounts.
-* Clearer Session Termination Notices: Distinguished SESSION_REPLACED,
-  SESSION_REVOKED, and SESSION_EXPIRED notices so revoked or replaced sessions
-  report their exact cause accurately.
+* Steady Photo Analysis Popover: Kept a single consistent Analyzing photos…
+  title throughout active photo analysis sessions instead of flickering between
+  Waiting for photo previews… and Analyzing photos… across import batches.
+* Stable Popover Layout & Counters: Locked a steady minimum width and applied
+  tabular numerals (tabular-nums) to the photo analysis status popover so live
+  analyzed/remaining counts never shift the popover width or close button
+  horizontally.
+* Reduced Navigator Re-renders: Removed the unused per-photo analysis progress
+  subscription from the bottom Page Navigator bar during batch analysis.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
