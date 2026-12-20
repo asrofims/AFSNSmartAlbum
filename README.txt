@@ -1,30 +1,25 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.18
+Version: 1.9.19
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.18 ]
+[ WHAT'S NEW IN 1.9.19 ]
 --------------------------------------------------------------------------------
-* Cross-Project Element Copy & Paste: Copy frame layouts, decorative frames,
-  shapes, lines, text, icons, and groups across open project tabs as clean
-  editable empty layout slots with automatic unit conversion (mm, cm, inch, px),
-  DPI scaling, and Album / Social Media format adaptation.
-* Photo Swap & Shuffle Crop Preservation: Preserve manual pan, zoom, and crop
-  rotation when swapping or shuffling photos across frames, keep Reset Crop
-  strictly centered, and add a dedicated Pro Auto Frame action to re-apply AI
-  face framing on demand.
-* Pixel-Unit DPI Clarification: Display a clear Metadata only (pixel size
-  unchanged) indicator in New Project and Export Album when working in pixel
-  (px) units.
-* License & Access Security Hardening: Lock production server
-  origins/credentials, unify entitlement checks with native Rust verification,
-  enforce offline lease and clock-rollback checks, and respect separate Account
-  vs Device license scopes on sign-out.
-* Export Modal Fixed Preview Pane: Decoupled the Export dialog's right-hand
-  settings scroll area from the left-hand live preview so scrolling export
-  options no longer shifts the preview pane.
+* Multi-Device Account Quota Support (Option B): Added structured handling for
+  dynamic Free and Pro active device limits (HTTP 409 DEVICE_LIMIT_REACHED)
+  without disturbing existing signed-in desktop sessions.
+* Interactive Device Limit Reached Panel: Displays your current active device
+  quota in Settings → License & Account with one-click actions to open Manage
+  Devices (My Account), Upgrade to Pro (for Free accounts when Pro supports more
+  devices), or Try Again.
+* Quick Manage Devices Shortcut: Added a convenient Manage Devices button
+  alongside Sign out in Settings → License & Account for signed-in Google
+  accounts.
+* Clearer Session Termination Notices: Distinguished SESSION_REPLACED,
+  SESSION_REVOKED, and SESSION_EXPIRED notices so revoked or replaced sessions
+  report their exact cause accurately.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
