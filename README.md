@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.18-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.9.19-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,13 +25,12 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.18
+## Current release highlights — v1.9.19
 
-- **Cross-Project Element Copy & Paste** — Copy frame layouts, decorative frames, shapes, lines, text, icons, and groups across open project tabs as clean editable empty layout slots with automatic unit conversion (`mm`, `cm`, `inch`, `px`), DPI scaling, and Album / Social Media format adaptation.
-- **Photo Swap & Shuffle Crop Preservation** — Preserve manual pan, zoom, and crop rotation when swapping or shuffling photos across frames, keep `Reset Crop` strictly centered, and add a dedicated Pro `Auto Frame` action to re-apply AI face framing on demand.
-- **Pixel-Unit DPI Clarification** — Display a clear `Metadata only (pixel size unchanged)` indicator in New Project and Export Album when working in pixel (`px`) units.
-- **License & Access Security Hardening** — Lock production server origins/credentials, unify entitlement checks with native Rust verification, enforce offline lease and clock-rollback checks, and respect separate Account vs Device license scopes on sign-out.
-- **Export Modal Fixed Preview Pane** — Decoupled the Export dialog's right-hand settings scroll area from the left-hand live preview so scrolling export options no longer shifts the preview pane.
+- **Multi-Device Account Quota Support (Option B)** — Added structured handling for dynamic Free and Pro active device limits (`HTTP 409 DEVICE_LIMIT_REACHED`) without disturbing existing signed-in desktop sessions.
+- **Interactive Device Limit Reached Panel** — Displays your current active device quota in `Settings → License & Account` with one-click actions to open **Manage Devices** (`My Account`), **Upgrade to Pro** (for Free accounts when Pro supports more devices), or **Try Again**.
+- **Quick Manage Devices Shortcut** — Added a convenient **Manage Devices** button alongside **Sign out** in `Settings → License & Account` for signed-in Google accounts.
+- **Clearer Session Termination Notices** — Distinguished `SESSION_REPLACED`, `SESSION_REVOKED`, and `SESSION_EXPIRED` notices so revoked or replaced sessions report their exact cause accurately.
 
 ## Highlights
 
