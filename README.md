@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.21-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.9.22-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,10 +25,10 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.21
+## Current release highlights — v1.9.22
 
-- **Monotonic Multi-Batch Photo Analysis Progress** — Fixed a progress looping bug where re-analyzing or manually analyzing more than 32 photos repeatedly jumped from `100%` back to `0%` on every 32-photo batch in the Filmstrip progress bar, Settings dialog, and Project Tabs tooltip.
-- **Accurate Re-Analyze Popover Counts** — Synchronized the bottom Page Navigator analysis popover (`analyzed · remaining`) with live session progress during Re-analyze instead of showing stale cached totals (`0 remaining`).
+- **Clear Multi-Selection on Adaptive Layout Changes** — Automatically clears active canvas selection, group rotation, crop mode, and snap guides whenever Adaptive / Smart Layout restructures a spread (applying a variation, cycling Next/Previous, or applying a template layout), preventing invisible ghost multi-selections.
+- **Stale Selection Protection in Inspector & Context Menu** — Hardened the Properties panel, lock shortcuts, canvas context menu, and Undo/Redo selection sync so only elements currently present on the active spread are treated as selected.
 
 ## Highlights
 
