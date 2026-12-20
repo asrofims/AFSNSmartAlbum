@@ -1,21 +1,19 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.20
+Version: 1.9.21
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.20 ]
+[ WHAT'S NEW IN 1.9.21 ]
 --------------------------------------------------------------------------------
-* Steady Photo Analysis Popover: Kept a single consistent Analyzing photos…
-  title throughout active photo analysis sessions instead of flickering between
-  Waiting for photo previews… and Analyzing photos… across import batches.
-* Stable Popover Layout & Counters: Locked a steady minimum width and applied
-  tabular numerals (tabular-nums) to the photo analysis status popover so live
-  analyzed/remaining counts never shift the popover width or close button
-  horizontally.
-* Reduced Navigator Re-renders: Removed the unused per-photo analysis progress
-  subscription from the bottom Page Navigator bar during batch analysis.
+* Monotonic Multi-Batch Photo Analysis Progress: Fixed a progress looping bug
+  where re-analyzing or manually analyzing more than 32 photos repeatedly jumped
+  from 100% back to 0% on every 32-photo batch in the Filmstrip progress bar,
+  Settings dialog, and Project Tabs tooltip.
+* Accurate Re-Analyze Popover Counts: Synchronized the bottom Page Navigator
+  analysis popover (analyzed · remaining) with live session progress during
+  Re-analyze instead of showing stale cached totals (0 remaining).
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
