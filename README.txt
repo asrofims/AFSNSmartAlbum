@@ -1,19 +1,21 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.21
+Version: 1.9.22
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.21 ]
+[ WHAT'S NEW IN 1.9.22 ]
 --------------------------------------------------------------------------------
-* Monotonic Multi-Batch Photo Analysis Progress: Fixed a progress looping bug
-  where re-analyzing or manually analyzing more than 32 photos repeatedly jumped
-  from 100% back to 0% on every 32-photo batch in the Filmstrip progress bar,
-  Settings dialog, and Project Tabs tooltip.
-* Accurate Re-Analyze Popover Counts: Synchronized the bottom Page Navigator
-  analysis popover (analyzed · remaining) with live session progress during
-  Re-analyze instead of showing stale cached totals (0 remaining).
+* Clear Multi-Selection on Adaptive Layout Changes: Automatically clears active
+  canvas selection, group rotation, crop mode, and snap guides whenever Adaptive
+  / Smart Layout restructures a spread (applying a variation, cycling
+  Next/Previous, or applying a template layout), preventing invisible ghost
+  multi-selections.
+* Stale Selection Protection in Inspector & Context Menu: Hardened the
+  Properties panel, lock shortcuts, canvas context menu, and Undo/Redo selection
+  sync so only elements currently present on the active spread are treated as
+  selected.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
