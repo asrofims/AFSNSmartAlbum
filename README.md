@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.19-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.9.20-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,12 +25,11 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.19
+## Current release highlights — v1.9.20
 
-- **Multi-Device Account Quota Support (Option B)** — Added structured handling for dynamic Free and Pro active device limits (`HTTP 409 DEVICE_LIMIT_REACHED`) without disturbing existing signed-in desktop sessions.
-- **Interactive Device Limit Reached Panel** — Displays your current active device quota in `Settings → License & Account` with one-click actions to open **Manage Devices** (`My Account`), **Upgrade to Pro** (for Free accounts when Pro supports more devices), or **Try Again**.
-- **Quick Manage Devices Shortcut** — Added a convenient **Manage Devices** button alongside **Sign out** in `Settings → License & Account` for signed-in Google accounts.
-- **Clearer Session Termination Notices** — Distinguished `SESSION_REPLACED`, `SESSION_REVOKED`, and `SESSION_EXPIRED` notices so revoked or replaced sessions report their exact cause accurately.
+- **Steady Photo Analysis Popover** — Kept a single consistent `Analyzing photos…` title throughout active photo analysis sessions instead of flickering between `Waiting for photo previews…` and `Analyzing photos…` across import batches.
+- **Stable Popover Layout & Counters** — Locked a steady minimum width and applied tabular numerals (`tabular-nums`) to the photo analysis status popover so live analyzed/remaining counts never shift the popover width or close button horizontally.
+- **Reduced Navigator Re-renders** — Removed the unused per-photo analysis progress subscription from the bottom Page Navigator bar during batch analysis.
 
 ## Highlights
 
