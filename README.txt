@@ -1,21 +1,41 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.22
+Version: 1.9.23
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.22 ]
+[ WHAT'S NEW IN 1.9.23 ]
 --------------------------------------------------------------------------------
-* Clear Multi-Selection on Adaptive Layout Changes: Automatically clears active
-  canvas selection, group rotation, crop mode, and snap guides whenever Adaptive
-  / Smart Layout restructures a spread (applying a variation, cycling
-  Next/Previous, or applying a template layout), preventing invisible ghost
-  multi-selections.
-* Stale Selection Protection in Inspector & Context Menu: Hardened the
-  Properties panel, lock shortcuts, canvas context menu, and Undo/Redo selection
-  sync so only elements currently present on the active spread are treated as
-  selected.
+* Strict Mood Archetypes & Streamlined Mood Modal: Rebuilt Dynamic Smart Layout
+  mood filtering with dedicated aesthetic grammars for Fine-Art, Clean Grid,
+  Hero, Mosaic, Diamond, and Cascade, replaced the complex Parametric
+  Adaptability sliders with one-click Mood & Pattern selection, and added a
+  2-option Photo Spacing toggle (From Properties vs Auto (By Mood)).
+* Auto Build Cross-Spine Layouts & Editorial Variety: Added the Photobook
+  Cross-Spine Layouts option with face-safe center fold protection, Full Bleed
+  contrast spreads, narrative pacing breathers, and broader rotation across all
+  six Moods and seven editorial pattern families.
+* My Templates Empty Placeholder Slots: Saved templates in My Templates can now
+  be applied even when the canvas has fewer photos than template slots
+  (including empty spreads), creating editable empty frames ready to fill via
+  Alt + Drag from the Filmstrip or Auto Build, alongside a cleaner fade-edge
+  horizontal strip for unassigned excess photos.
+* Album Preview Ctrl + Scroll Wheel Zoom: Matched the Album / Post Preview grid
+  zoom interaction to the main canvas (Ctrl + Scroll for proportional zoom and
+  Ctrl + Shift + Scroll for fine 2% steps).
+* Multi-Select 2D-Aware Gap Spacing: Upgraded Set Gap H and Set Gap V to
+  preserve multi-row grids and asymmetric collages via a 2D spatial neighbor
+  graph, synchronized default gap values accurately to the active canvas unit,
+  and prevented no-op Undo entries.
+* Safe Margin All Sides & Spine = 0 Recovery: Fixed mixed-margin input handling
+  and cross-spine layout adaptation so restoring positive All Sides margins
+  after setting Spine = 0 works reliably.
+* Resilient Profile Avatar & Icon Pagination: Added automatic
+  exponential-backoff retry for Google account profile avatars, preserved loaded
+  external icon pages during transient Load More errors, removed the redundant
+  crop icon button in Shape Photo Fill, and cleaned up inline AI Learned / AI
+  Variation layout labels.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
