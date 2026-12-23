@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.25-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.9.26-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,11 +25,11 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.25
+## Current release highlights — v1.9.26
 
-- **Social Media Editorial Layout Engine** — Introduced a dedicated format-aware layout engine (`1:1` Square, `4:5` Portrait, `9:16` Story, `16:9` Landscape, and multi-slide `Carousel`) across all six Dynamic Moods—adding Fine-Art Filmstrip, Lookbook, Salon Gallery Wall, and Caption-Space Posters; Hero Magazine Cover, 4-corner L-Wrap, Center Spotlight, Dual-Anchor, and Caption Posters; Clean Grid Windowpane, Vertical Columns, and Equal-Area `1-2-1` grids; Mosaic Rotating Pinwheel (`5–9` photos), Interlocking Bento Columns, and Tiered Magazine Collages; Centered Diamond Medallion & Vertical Lozenge; and Cascade Staircase, Stepped Masonry, and S-Flow—while keeping Social Media AI Layout Learning fully active and Album/Cover outputs unchanged.
-- **Balanced & Clean Grid Vertical Column Strips (`2×1`–`5×1`)** — Unlocked deliberate uniform full-height vertical column strips (including `4×1` on `4:5` Portrait and `2×1`–`4×1` on `9:16` Story, plus `2×1`–`4×1` on Portrait Album pages) in Balanced and Dynamic Clean Grid while continuing to block irregular accidental thin slivers.
-- **Anti-Ragged Social Media Patterns & Readability Guardrails** — Optically centered Social Media `All Patterns` and named-pattern envelopes, balanced dense `Split Cascade` and `Hero Cascade` proportions, added vertical top/bottom `Split Cascade` bands for tall Portrait/Story posts, and enforced minimum frame readability floors to eliminate postage-stamp rows and low-coverage floating clumps.
+- **Align to Selection & Adobe-Style Key Object Alignment** — Redesigned the multi-selection Alignment panel with a unified `Align To` selector (`Selection`, `Key Object`, `Safe Margin`, `Canvas Edge`) and 6 alignment actions across photos, text, shapes, graphics, groups, and mixed selections. When 2 or more objects are selected on the canvas, single-clicking any selected object pins it as the stationary **Key Object** with a bold zoom-invariant Electric Cyan highlight (and right-click `Set as Key Object` / `Clear Key Object` support), including locked elements acting as stationary anchors.
+- **Key Object Synergy for Match Size & Gap Spacing** — Active Key Object anchoring extends seamlessly to **Match Size** (`Width`, `Height`, `Both` match the exact dimensions of the Key Object without mutating it) and **Gap Spacing** (`Set Gap H` / `Set Gap V` spaces all unlocked neighbors evenly around the stationary Key Object while preserving 2D grid topology).
+- **Shortcut Reference & Context Menu Precision** — Documented the Key Object canvas gesture in Settings (`Canvas & Selection`), added `Selection` and `Key Object` actions to the canvas right-click `Align` submenu, and ensured context-menu gap actions convert spread/project spacing cleanly into the active canvas unit.
 
 ## Highlights
 
