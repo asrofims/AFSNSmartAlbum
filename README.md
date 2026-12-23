@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.23-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.9.24-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,15 +25,11 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.23
+## Current release highlights — v1.9.24
 
-- **Strict Mood Archetypes & Streamlined Mood Modal** — Rebuilt Dynamic Smart Layout mood filtering with dedicated aesthetic grammars for Fine-Art, Clean Grid, Hero, Mosaic, Diamond, and Cascade, replaced the complex Parametric Adaptability sliders with one-click Mood & Pattern selection, and added a 2-option Photo Spacing toggle (`From Properties` vs `Auto (By Mood)`).
-- **Auto Build Cross-Spine Layouts & Editorial Variety** — Added the Photobook Cross-Spine Layouts option with face-safe center fold protection, Full Bleed contrast spreads, narrative pacing breathers, and broader rotation across all six Moods and seven editorial pattern families.
-- **My Templates Empty Placeholder Slots** — Saved templates in My Templates can now be applied even when the canvas has fewer photos than template slots (including empty spreads), creating editable empty frames ready to fill via `Alt + Drag` from the Filmstrip or Auto Build, alongside a cleaner fade-edge horizontal strip for unassigned excess photos.
-- **Album Preview `Ctrl + Scroll Wheel` Zoom** — Matched the Album / Post Preview grid zoom interaction to the main canvas (`Ctrl + Scroll` for proportional zoom and `Ctrl + Shift + Scroll` for fine 2% steps).
-- **Multi-Select 2D-Aware Gap Spacing** — Upgraded `Set Gap H` and `Set Gap V` to preserve multi-row grids and asymmetric collages via a 2D spatial neighbor graph, synchronized default gap values accurately to the active canvas unit, and prevented no-op Undo entries.
-- **Safe Margin `All Sides` & `Spine = 0` Recovery** — Fixed mixed-margin input handling and cross-spine layout adaptation so restoring positive `All Sides` margins after setting `Spine = 0` works reliably.
-- **Resilient Profile Avatar & Icon Pagination** — Added automatic exponential-backoff retry for Google account profile avatars, preserved loaded external icon pages during transient `Load More` errors, removed the redundant crop icon button in Shape Photo Fill, and cleaned up inline `AI Learned` / `AI Variation` layout labels.
+- **Mood-Aware Pattern Ordering & Character** — Ordered `All Patterns` families by active Mood affinity (e.g., Fine-Art leads with Arch/Valley, Hero with Hero Cascade, Cascade with Split Cascade, Clean Grid with Offset Columns, Mosaic with Alternating Rhythm, Diamond with Zigzag), surfaced the active `Mood Default` pool right after the top two pattern families, sharpened Mood character inside named patterns, and added compact `<Mood> · <Pattern>` labels plus clean inline pattern labels on `All Patterns` variation cards.
+- **New Project Open Spread Info Bar** — Refined the Open Spread dimension notice into a single balanced row (`Open Spread: <size> (<px>)` with `2 facing pages` right-aligned) so decimal measurements no longer wrap awkwardly to an orphan second line, and removed duplicate pixel dimensions when using `px` units.
+- **Balanced Mode Positive Spine Margin Recovery** — Fixed `applyAdaptiveLayoutToSpread` so restoring a positive Safe Margin `Spine` (e.g., `0 → 1 cm` or `All Sides`) on a cross-spine Balanced spread cleanly separates unlocked photos back into Left and Right Page Safe Areas, replaced the hardcoded `5`-unit threshold with unit-invariant tolerances across `mm`, `cm`, `inch`, and `px`, and balanced spine-centered panoramic frames evenly across both pages.
 
 ## Highlights
 
