@@ -1,29 +1,32 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.24
+Version: 1.9.25
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.24 ]
+[ WHAT'S NEW IN 1.9.25 ]
 --------------------------------------------------------------------------------
-* Mood-Aware Pattern Ordering & Character: Ordered All Patterns families by
-  active Mood affinity (e.g., Fine-Art leads with Arch/Valley, Hero with Hero
-  Cascade, Cascade with Split Cascade, Clean Grid with Offset Columns, Mosaic
-  with Alternating Rhythm, Diamond with Zigzag), surfaced the active Mood
-  Default pool right after the top two pattern families, sharpened Mood
-  character inside named patterns, and added compact <Mood> · <Pattern> labels
-  plus clean inline pattern labels on All Patterns variation cards.
-* New Project Open Spread Info Bar: Refined the Open Spread dimension notice
-  into a single balanced row (Open Spread: <size> (<px>) with 2 facing pages
-  right-aligned) so decimal measurements no longer wrap awkwardly to an orphan
-  second line, and removed duplicate pixel dimensions when using px units.
-* Balanced Mode Positive Spine Margin Recovery: Fixed
-  applyAdaptiveLayoutToSpread so restoring a positive Safe Margin Spine (e.g., 0
-  → 1 cm or All Sides) on a cross-spine Balanced spread cleanly separates
-  unlocked photos back into Left and Right Page Safe Areas, replaced the
-  hardcoded 5-unit threshold with unit-invariant tolerances across mm, cm, inch,
-  and px, and balanced spine-centered panoramic frames evenly across both pages.
+* Social Media Editorial Layout Engine: Introduced a dedicated format-aware
+  layout engine (1:1 Square, 4:5 Portrait, 9:16 Story, 16:9 Landscape, and
+  multi-slide Carousel) across all six Dynamic Moods—adding Fine-Art Filmstrip,
+  Lookbook, Salon Gallery Wall, and Caption-Space Posters; Hero Magazine Cover,
+  4-corner L-Wrap, Center Spotlight, Dual-Anchor, and Caption Posters; Clean
+  Grid Windowpane, Vertical Columns, and Equal-Area 1-2-1 grids; Mosaic Rotating
+  Pinwheel (5–9 photos), Interlocking Bento Columns, and Tiered Magazine
+  Collages; Centered Diamond Medallion & Vertical Lozenge; and Cascade
+  Staircase, Stepped Masonry, and S-Flow—while keeping Social Media AI Layout
+  Learning fully active and Album/Cover outputs unchanged.
+* Balanced & Clean Grid Vertical Column Strips (2×1–5×1): Unlocked deliberate
+  uniform full-height vertical column strips (including 4×1 on 4:5 Portrait and
+  2×1–4×1 on 9:16 Story, plus 2×1–4×1 on Portrait Album pages) in Balanced and
+  Dynamic Clean Grid while continuing to block irregular accidental thin
+  slivers.
+* Anti-Ragged Social Media Patterns & Readability Guardrails: Optically centered
+  Social Media All Patterns and named-pattern envelopes, balanced dense Split
+  Cascade and Hero Cascade proportions, added vertical top/bottom Split Cascade
+  bands for tall Portrait/Story posts, and enforced minimum frame readability
+  floors to eliminate postage-stamp rows and low-coverage floating clumps.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
