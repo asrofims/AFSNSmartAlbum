@@ -1,29 +1,40 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.26
+Version: 1.9.27
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.26 ]
+[ WHAT'S NEW IN 1.9.27 ]
 --------------------------------------------------------------------------------
-* Align to Selection & Adobe-Style Key Object Alignment: Redesigned the
-  multi-selection Alignment panel with a unified Align To selector (Selection,
-  Key Object, Safe Margin, Canvas Edge) and 6 alignment actions across photos,
-  text, shapes, graphics, groups, and mixed selections. When 2 or more objects
-  are selected on the canvas, single-clicking any selected object pins it as the
-  stationary Key Object with a bold zoom-invariant Electric Cyan highlight (and
-  right-click Set as Key Object / Clear Key Object support), including locked
-  elements acting as stationary anchors.
-* Key Object Synergy for Match Size & Gap Spacing: Active Key Object anchoring
-  extends seamlessly to Match Size (Width, Height, Both match the exact
-  dimensions of the Key Object without mutating it) and Gap Spacing (Set Gap H /
-  Set Gap V spaces all unlocked neighbors evenly around the stationary Key
-  Object while preserving 2D grid topology).
-* Shortcut Reference & Context Menu Precision: Documented the Key Object canvas
-  gesture in Settings (Canvas & Selection), added Selection and Key Object
-  actions to the canvas right-click Align submenu, and ensured context-menu gap
-  actions convert spread/project spacing cleanly into the active canvas unit.
+* Auto Build Flexible Photo Ordering (By Time & Random), EXIF Capture Time &
+  Gallery Filtering: Added native EXIF capture-time extraction (DateTimeOriginal
+  → DateTimeDigitized → DateTime with file-time fallback) across library sorting
+  and Auto Build, selectable By Time (with configurable Scene Time Gap presets
+  Off, 5m, 20m, 1h, 3h, or custom minutes) and Random sequencing across Replace
+  All, Append, and Fill Existing Frames, plus non-destructive gallery filtering
+  by status (Show All, Unused, Used, Favorites, Selected), Folder Collection,
+  and Capture-Time Session with clean single-line selection controls.
+* Auto Build Single-Photo Spread Variety: Replaced the single static fallback
+  layout on 1-photo album spreads with an aspect-aware editorial catalog (Center
+  Museum Mat, Floating Fine-Art Centerpiece, Safe Panorama, Cinematic Letterbox,
+  Asymmetric Left/Right Straddles, Full Bleed Spread/Straddles, and Single-Page
+  Editorial Heroes) featuring Regenerate recency tracking, portrait crop
+  protection, AI face-safe spine protection, and strict Cross-Spine Layouts OFF
+  / manual margin compliance.
+* Social Media Auto Build Editorial Engine & Zero Safe Margin Full-Canvas Mode:
+  Upgraded Social Media Auto Build with DPI- and unit-invariant proportional
+  Safe Margins, automatic edge-to-edge Full Bleed on multi-photo posts,
+  double-margin protection on airy moods, and direct routing through the Social
+  Editorial engine across Portrait (4:5), Square (1:1), and Story (9:16)
+  formats. Explicitly setting manual Safe Margin = 0 now strictly generates
+  edge-to-edge Balanced full-canvas layouts across both Social Media and
+  Photobook Albums.
+* Preview Thumbnail Edge Hairlines: Fixed faint top/bottom white hairlines on
+  full-bleed Auto Build and Navigator thumbnails at fractional Windows DPI
+  scales (e.g., 1080 × 1350 at 125% scaling) by preventing floating-point
+  Math.ceil phantom pixels and keeping edge-fill overscan visible inside the
+  outer thumbnail clip.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
