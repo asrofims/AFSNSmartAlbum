@@ -1,42 +1,38 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.28
+Version: 1.9.29
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.28 ]
+[ WHAT'S NEW IN 1.9.29 ]
 --------------------------------------------------------------------------------
-* Multi-Spread .afsnt Templates & Streamlined Template Library: Upgraded .afsnt
-  templates (version: 7) to store 2–100 spreads or posts in a single shareable
-  file with 100% backward compatibility. Added dynamic Current Only / Select
-  Spreads saving, a preview-first multi-spread Apply Template dialog (Add as New
-  vs Apply to Current, selectable thumbnail strip, unified dependency check, and
-  1-step Undo), single-package .afsnt bundle export alongside separate-file
-  export, a compact icon-based Import Templates dialog, minimalist flat Saved
-  Templates rows with seamless icon-to-checkbox selection, and a collapsible
-  Search & Filters accordion with edge-fade filter chips.
-* Cross-Project Canvas Copy & Paste with Auto-Imported Photos: Copying and
-  pasting canvas elements across open project tabs now automatically imports and
-  deduplicates referenced library photos into the target Filmstrip (preserving
-  crops, adjustments, AI face data, and bounded preview/thumbnail caches), with
-  Paste Empty Layout available in the context menu.
-* Cached Previews for Missing Photos & Modern Missing Indicators: Missing
-  library photos now continue displaying existing cached previews and thumbnails
-  across the Filmstrip, Canvas, Navigator, and Preview grids with cohesive
-  rose-crimson missing badges and updated Relink dialog styling, while
-  preserving strict Export Preflight safety.
-* Album & Post Grid Preview Performance: Optimized Preview Grid scrolling on
-  large projects with adaptive per-slot thumbnail/preview selection, bounded
-  Grid-only LRU image and card-bitmap caches (reclaimed on exit),
-  concurrency-capped render scheduling with immediate scroll-out cancellation,
-  and memoized preview cards.
-* Navigator Hairlines, Preview Text Flash, Dropdown Clipping & Slice Badges:
-  Eliminated top/bottom white hairlines on Page Navigator drawer thumbnails
-  across Windows DPI scales (100%–200%), fixed a transient bounding-box flash on
-  text elements when switching Apply Template previews, fixed descender clipping
-  in Select dropdown labels, and simplified Export Preview carousel slice badges
-  to clean centered numbers (1, 2, 3, …).
+* Empty Shape Solid-Fill Noise Effect: Added an Effects → Noise (0–100%) control
+  directly inside the Appearance inspector for empty closed 2D shapes (rect,
+  circle, ellipse, star, polygon without photo fills), supporting slider,
+  numeric input with steppers, single-step Undo, Reset, multi-selection Mixed
+  state, lock/fill guards, .afsnt template round-trips, and consistent grain
+  rendering across the Konva canvas, Spread Navigator, Export/Grid Preview, and
+  native 300 DPI Rust export.
+* Resilient Online Stock (Pixabay) Previews & Instant Canvas Placement: Added a
+  shared decoded preview cache and local blob: preview store with
+  visibility-gated sequential pacing, automatic HTTP 429 cooldown protection,
+  and priority yielding during placement so loaded asset cards render
+  immediately on the canvas without redundant network fetches.
+* Native Download Retry & Headers: Upgraded native high-resolution artwork
+  downloads with explicit User-Agent/Accept headers and bounded HTTP 429/503
+  retry backoff.
+* Pixabay Dark Frame & Preview Failure Fixes: Eliminated dark empty frames when
+  placing loaded Pixabay cards onto the canvas and prevented multi-card preview
+  retry storms against rate-limited endpoints.
+* Silent Catalog Refresh & Stable Card + Overlay: Removed the green success
+  banner shown on every Assets catalog refresh (retaining error notices for
+  genuine offline/outage states), fixed the slight vertical hover/active drop
+  glitch on the card + quick-add button, and hid the + button over Preview
+  unavailable / Retry fallback cards.
+* Empty Shape Export Preview Accuracy: Fixed hollow shapes (Fill disabled) from
+  receiving ghost noise and removed 'overlay' color darkening on noisy solid
+  shapes in Export Preview and Grid Preview.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
