@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.28-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.9.29-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,13 +25,14 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.28
+## Current release highlights — v1.9.29
 
-- **Multi-Spread `.afsnt` Templates & Streamlined Template Library** — Upgraded `.afsnt` templates (`version: 7`) to store `2–100` spreads or posts in a single shareable file with 100% backward compatibility. Added dynamic `Current Only` / `Select Spreads` saving, a preview-first multi-spread **Apply Template** dialog (`Add as New` vs `Apply to Current`, selectable thumbnail strip, unified dependency check, and 1-step Undo), single-package `.afsnt` bundle export alongside separate-file export, a compact icon-based **Import Templates** dialog, minimalist flat **Saved Templates** rows with seamless icon-to-checkbox selection, and a collapsible **Search & Filters** accordion with edge-fade filter chips.
-- **Cross-Project Canvas Copy & Paste with Auto-Imported Photos** — Copying and pasting canvas elements across open project tabs now automatically imports and deduplicates referenced library photos into the target Filmstrip (preserving crops, adjustments, AI face data, and bounded preview/thumbnail caches), with `Paste Empty Layout` available in the context menu.
-- **Cached Previews for Missing Photos & Modern Missing Indicators** — Missing library photos now continue displaying existing cached previews and thumbnails across the Filmstrip, Canvas, Navigator, and Preview grids with cohesive rose-crimson missing badges and updated Relink dialog styling, while preserving strict Export Preflight safety.
-- **Album & Post Grid Preview Performance** — Optimized Preview Grid scrolling on large projects with adaptive per-slot thumbnail/preview selection, bounded Grid-only LRU image and card-bitmap caches (reclaimed on exit), concurrency-capped render scheduling with immediate scroll-out cancellation, and memoized preview cards.
-- **Navigator Hairlines, Preview Text Flash, Dropdown Clipping & Slice Badges** — Eliminated top/bottom white hairlines on Page Navigator drawer thumbnails across Windows DPI scales (`100%–200%`), fixed a transient bounding-box flash on text elements when switching Apply Template previews, fixed descender clipping in `Select` dropdown labels, and simplified Export Preview carousel slice badges to clean centered numbers (`1`, `2`, `3`, …).
+- **Empty Shape Solid-Fill Noise Effect** — Added an **Effects → Noise** (`0–100%`) control directly inside the **Appearance** inspector for empty closed 2D shapes (`rect`, `circle`, `ellipse`, `star`, `polygon` without photo fills), supporting slider, numeric input with steppers, single-step Undo, Reset, multi-selection `Mixed` state, lock/fill guards, `.afsnt` template round-trips, and consistent grain rendering across the Konva canvas, Spread Navigator, Export/Grid Preview, and native 300 DPI Rust export.
+- **Resilient Online Stock (Pixabay) Previews & Instant Canvas Placement** — Added a shared decoded preview cache and local `blob:` preview store with visibility-gated sequential pacing, automatic HTTP `429` cooldown protection, and priority yielding during placement so loaded asset cards render immediately on the canvas without redundant network fetches.
+- **Native Download Retry & Headers** — Upgraded native high-resolution artwork downloads with explicit `User-Agent`/`Accept` headers and bounded HTTP `429`/`503` retry backoff.
+- **Pixabay Dark Frame & Preview Failure Fixes** — Eliminated dark empty frames when placing loaded Pixabay cards onto the canvas and prevented multi-card preview retry storms against rate-limited endpoints.
+- **Silent Catalog Refresh & Stable Card `+` Overlay** — Removed the green success banner shown on every Assets catalog refresh (retaining error notices for genuine offline/outage states), fixed the slight vertical hover/active drop glitch on the card `+` quick-add button, and hid the `+` button over `Preview unavailable` / `Retry` fallback cards.
+- **Empty Shape Export Preview Accuracy** — Fixed hollow shapes (`Fill` disabled) from receiving ghost noise and removed `'overlay'` color darkening on noisy solid shapes in Export Preview and Grid Preview.
 
 ## Highlights
 
