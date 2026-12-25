@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.27-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.9.28-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,12 +25,13 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.27
+## Current release highlights — v1.9.28
 
-- **Auto Build Flexible Photo Ordering (`By Time` & `Random`), EXIF Capture Time & Gallery Filtering** — Added native EXIF capture-time extraction (`DateTimeOriginal` → `DateTimeDigitized` → `DateTime` with file-time fallback) across library sorting and Auto Build, selectable **By Time** (with configurable **Scene Time Gap** presets `Off`, `5m`, `20m`, `1h`, `3h`, or custom minutes) and **Random** sequencing across Replace All, Append, and Fill Existing Frames, plus non-destructive gallery filtering by status (`Show All`, `Unused`, `Used`, `Favorites`, `Selected`), Folder Collection, and Capture-Time Session with clean single-line selection controls.
-- **Auto Build Single-Photo Spread Variety** — Replaced the single static fallback layout on 1-photo album spreads with an aspect-aware editorial catalog (Center Museum Mat, Floating Fine-Art Centerpiece, Safe Panorama, Cinematic Letterbox, Asymmetric Left/Right Straddles, Full Bleed Spread/Straddles, and Single-Page Editorial Heroes) featuring Regenerate recency tracking, portrait crop protection, AI face-safe spine protection, and strict `Cross-Spine Layouts` OFF / manual margin compliance.
-- **Social Media Auto Build Editorial Engine & Zero Safe Margin Full-Canvas Mode** — Upgraded Social Media Auto Build with DPI- and unit-invariant proportional Safe Margins, automatic edge-to-edge Full Bleed on multi-photo posts, double-margin protection on airy moods, and direct routing through the Social Editorial engine across Portrait (`4:5`), Square (`1:1`), and Story (`9:16`) formats. Explicitly setting manual `Safe Margin = 0` now strictly generates edge-to-edge Balanced full-canvas layouts across both Social Media and Photobook Albums.
-- **Preview Thumbnail Edge Hairlines** — Fixed faint top/bottom white hairlines on full-bleed Auto Build and Navigator thumbnails at fractional Windows DPI scales (e.g., `1080 × 1350` at `125%` scaling) by preventing floating-point `Math.ceil` phantom pixels and keeping edge-fill overscan visible inside the outer thumbnail clip.
+- **Multi-Spread `.afsnt` Templates & Streamlined Template Library** — Upgraded `.afsnt` templates (`version: 7`) to store `2–100` spreads or posts in a single shareable file with 100% backward compatibility. Added dynamic `Current Only` / `Select Spreads` saving, a preview-first multi-spread **Apply Template** dialog (`Add as New` vs `Apply to Current`, selectable thumbnail strip, unified dependency check, and 1-step Undo), single-package `.afsnt` bundle export alongside separate-file export, a compact icon-based **Import Templates** dialog, minimalist flat **Saved Templates** rows with seamless icon-to-checkbox selection, and a collapsible **Search & Filters** accordion with edge-fade filter chips.
+- **Cross-Project Canvas Copy & Paste with Auto-Imported Photos** — Copying and pasting canvas elements across open project tabs now automatically imports and deduplicates referenced library photos into the target Filmstrip (preserving crops, adjustments, AI face data, and bounded preview/thumbnail caches), with `Paste Empty Layout` available in the context menu.
+- **Cached Previews for Missing Photos & Modern Missing Indicators** — Missing library photos now continue displaying existing cached previews and thumbnails across the Filmstrip, Canvas, Navigator, and Preview grids with cohesive rose-crimson missing badges and updated Relink dialog styling, while preserving strict Export Preflight safety.
+- **Album & Post Grid Preview Performance** — Optimized Preview Grid scrolling on large projects with adaptive per-slot thumbnail/preview selection, bounded Grid-only LRU image and card-bitmap caches (reclaimed on exit), concurrency-capped render scheduling with immediate scroll-out cancellation, and memoized preview cards.
+- **Navigator Hairlines, Preview Text Flash, Dropdown Clipping & Slice Badges** — Eliminated top/bottom white hairlines on Page Navigator drawer thumbnails across Windows DPI scales (`100%–200%`), fixed a transient bounding-box flash on text elements when switching Apply Template previews, fixed descender clipping in `Select` dropdown labels, and simplified Export Preview carousel slice badges to clean centered numbers (`1`, `2`, `3`, …).
 
 ## Highlights
 
