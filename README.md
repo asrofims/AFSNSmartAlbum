@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.9.31-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.9.32-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,10 +25,10 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.9.31
+## Current release highlights — v1.9.32
 
-- **My Templates Cold-Start Library Hydration** — Restored automatic loading of saved layout templates and template folders when opening the **My Templates** panel on a fresh app session, fixing the regression where the list showed `0 choices` / `No Saved Templates` after restarting the app until a new template was saved or imported.
-- **Template Library Initial Loading & Error States** — Coalesced concurrent initial template library reads to avoid duplicate SQLite IPC queries, and distinguished initial loading (`Loading Templates…`) and load-failure (`Could Not Load Templates` with Retry) states from a genuinely empty template library.
+- **Reliable Shared Layout Templates (`.afsnt`)** — Automatically excludes temporary **Stock & Art** assets when saving, duplicating, or exporting `.afsnt` layout templates so shared templates stay reliable long-term, while keeping vector icons, permanent library frames/elements, and active projects completely untouched. The **Save Layout as Template** dialog now previews the exact saved layout and displays a clear notice when Stock & Art items are omitted.
+- **Smooth Vertical Touchpad Scrolling Across Modals & Panels** — Eliminated diagonal/tilted Precision Touchpad scrolling and unintended horizontal overscroll bounce across vertical modals and panels (including **Save Layout as Template**, **Help & Tutorials**, **Settings**, **Apply Template**, and inspector drawers) while preserving horizontal scrolling for wide tables, Filmstrip, Page Navigator, and the 2D canvas.
 
 ## Highlights
 
