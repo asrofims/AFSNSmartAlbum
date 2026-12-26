@@ -1,21 +1,24 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.31
+Version: 1.9.32
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.31 ]
+[ WHAT'S NEW IN 1.9.32 ]
 --------------------------------------------------------------------------------
-* My Templates Cold-Start Library Hydration: Restored automatic loading of saved
-  layout templates and template folders when opening the My Templates panel on a
-  fresh app session, fixing the regression where the list showed 0 choices / No
-  Saved Templates after restarting the app until a new template was saved or
-  imported.
-* Template Library Initial Loading & Error States: Coalesced concurrent initial
-  template library reads to avoid duplicate SQLite IPC queries, and
-  distinguished initial loading (Loading Templates…) and load-failure (Could Not
-  Load Templates with Retry) states from a genuinely empty template library.
+* Reliable Shared Layout Templates (.afsnt): Automatically excludes temporary
+  Stock & Art assets when saving, duplicating, or exporting .afsnt layout
+  templates so shared templates stay reliable long-term, while keeping vector
+  icons, permanent library frames/elements, and active projects completely
+  untouched. The Save Layout as Template dialog now previews the exact saved
+  layout and displays a clear notice when Stock & Art items are omitted.
+* Smooth Vertical Touchpad Scrolling Across Modals & Panels: Eliminated
+  diagonal/tilted Precision Touchpad scrolling and unintended horizontal
+  overscroll bounce across vertical modals and panels (including Save Layout as
+  Template, Help & Tutorials, Settings, Apply Template, and inspector drawers)
+  while preserving horizontal scrolling for wide tables, Filmstrip, Page
+  Navigator, and the 2D canvas.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
