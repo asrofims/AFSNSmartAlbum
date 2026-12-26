@@ -1,44 +1,21 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.30
+Version: 1.9.31
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.30 ]
+[ WHAT'S NEW IN 1.9.31 ]
 --------------------------------------------------------------------------------
-* Unified Online Asset Cache Stats, Safe Clear & Startup Orphan Auto-Cleanup:
-  Upgraded the Assets panel footer from Cached Frames: to Cached Assets:
-  covering all cached Frames, Graphics, local graphics/photo-previews, and
-  browsing preview caches without double-counting. Added Safe Clear via standard
-  ConfirmDialog that deletes only unreferenced assets while protecting assets
-  active across SQLite projects, saved .afsnt templates (v1–v7), open project
-  tabs, clipboard, and in-flight downloads, plus an automatic 7-day startup
-  orphan cleanup and hardened auto-recovery on reopen, tab switch, and canvas
-  load errors.
-* Canva-Style Minimalist Empty Photo Placeholder: Replaced legacy empty-frame
-  placeholders and numbered Empty 1..N overlays with a shared pure-vector
-  Canva-style landscape placeholder (sky, soft clouds, layered hills,
-  distortion-free cover framing, and no number badges) consistently across Konva
-  Editor Canvas, Spread Navigator, Apply Template Live Preview & thumbnail
-  strip, Save Template spread picker, TemplatePreview, and Album/Export
-  Preview—while keeping native JPG/PDF final export completely clean.
-* Unified Apply Template Dialog (Single & Multi-Spread) with Smart Default &
-  Interactive Photo Picker: Unified single-spread and multi-spread template
-  application into one shared Apply Template dialog with Smart Default (Apply to
-  Current when active photos fit; automatically Add as New when active photos
-  exceed template slots), non-blocking excess photo support, a minimalist
-  interactive thumbnail picker (Choose Photo / Choose N Photos) with instant
-  live preview swap, clean replacement of old unlocked design elements on Apply
-  to Current (preserving locked objects and selected photos), safe Filmstrip
-  retention, and 1-step Undo restoration.
-* Eliminated Orphaned Old Elements on Apply to Current: Applying a template onto
-  a populated spread/post now cleanly removes old unlocked text labels,
-  decorative shapes, graphics/icons, and decorative image assets so previous
-  layout remnants never overlap the newly applied template.
-* PRO & Cache Version Purge Parity: Fixed PRO graphic cache purging and asset
-  cache version migration to clean native disk caches in sync with WebView
-  CacheStorage.
+* My Templates Cold-Start Library Hydration: Restored automatic loading of saved
+  layout templates and template folders when opening the My Templates panel on a
+  fresh app session, fixing the regression where the list showed 0 choices / No
+  Saved Templates after restarting the app until a new template was saved or
+  imported.
+* Template Library Initial Loading & Error States: Coalesced concurrent initial
+  template library reads to avoid duplicate SQLite IPC queries, and
+  distinguished initial loading (Loading Templates…) and load-failure (Could Not
+  Load Templates with Retry) states from a genuinely empty template library.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
