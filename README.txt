@@ -1,24 +1,32 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.9.32
+Version: 1.10.1
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.9.32 ]
+[ WHAT'S NEW IN 1.10.1 ]
 --------------------------------------------------------------------------------
-* Reliable Shared Layout Templates (.afsnt): Automatically excludes temporary
-  Stock & Art assets when saving, duplicating, or exporting .afsnt layout
-  templates so shared templates stay reliable long-term, while keeping vector
-  icons, permanent library frames/elements, and active projects completely
-  untouched. The Save Layout as Template dialog now previews the exact saved
-  layout and displays a clear notice when Stock & Art items are omitted.
-* Smooth Vertical Touchpad Scrolling Across Modals & Panels: Eliminated
-  diagonal/tilted Precision Touchpad scrolling and unintended horizontal
-  overscroll bounce across vertical modals and panels (including Save Layout as
-  Template, Help & Tutorials, Settings, Apply Template, and inspector drawers)
-  while preserving horizontal scrolling for wide tables, Filmstrip, Page
-  Navigator, and the 2D canvas.
+* Multi-Slot Decorative & Collage Frames (v2.0): Supports decorative frames with
+  1–12 photo slots, 10 geometric & organic slot shapes plus smooth Catmull-Rom
+  contours, resolution-independent edge feathering/bleed, and outer-opening
+  collage clipping across the live Konva canvas, Export Preview, Grid View, Page
+  Navigator, .afsn format v8, .afsnt templates, and native 300 DPI Rust export.
+* Collage Frame Inspector & Dynamic Gap Controls: Manage multi-slot photos with
+  thumbnails, quick crop, and per-slot clear directly from the right Properties
+  panel, plus live non-destructive Slot Gap (0–10%) and Gap Color (solid color,
+  Eyedropper, or transparent No Color) controls.
+* Direct Drop for Empty Photo Frames & Multi-Photo Detach: Drop photos directly
+  into any empty photo frame or collage slot without holding Alt (keep Alt +
+  Drop to safely replace filled photos or fill decorative shapes), and detach
+  multi-slot decorative frames into individual photos at their exact canvas
+  positions and rotations with one-step Undo.
+* Template Preview, Edge-Flush Saving & Navigator Fidelity: Fixed multi-slot SVG
+  clip rendering and empty placeholder previews in Save Layout as Template and
+  Page Navigator, tightened decorative frame selection bounds so edge-flush
+  decorative frames save cleanly as templates, added clean general frame icons
+  in Layers, and eliminated thin photo edge-fill lines when decorative frames
+  touch page borders.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
