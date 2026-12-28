@@ -1,32 +1,22 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.10.1
+Version: 1.10.2
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.10.1 ]
+[ WHAT'S NEW IN 1.10.2 ]
 --------------------------------------------------------------------------------
-* Multi-Slot Decorative & Collage Frames (v2.0): Supports decorative frames with
-  1–12 photo slots, 10 geometric & organic slot shapes plus smooth Catmull-Rom
-  contours, resolution-independent edge feathering/bleed, and outer-opening
-  collage clipping across the live Konva canvas, Export Preview, Grid View, Page
-  Navigator, .afsn format v8, .afsnt templates, and native 300 DPI Rust export.
-* Collage Frame Inspector & Dynamic Gap Controls: Manage multi-slot photos with
-  thumbnails, quick crop, and per-slot clear directly from the right Properties
-  panel, plus live non-destructive Slot Gap (0–10%) and Gap Color (solid color,
-  Eyedropper, or transparent No Color) controls.
-* Direct Drop for Empty Photo Frames & Multi-Photo Detach: Drop photos directly
-  into any empty photo frame or collage slot without holding Alt (keep Alt +
-  Drop to safely replace filled photos or fill decorative shapes), and detach
-  multi-slot decorative frames into individual photos at their exact canvas
-  positions and rotations with one-step Undo.
-* Template Preview, Edge-Flush Saving & Navigator Fidelity: Fixed multi-slot SVG
-  clip rendering and empty placeholder previews in Save Layout as Template and
-  Page Navigator, tightened decorative frame selection bounds so edge-flush
-  decorative frames save cleanly as templates, added clean general frame icons
-  in Layers, and eliminated thin photo edge-fill lines when decorative frames
-  touch page borders.
+* Multi-Slot Photo Shuffle (S Shortcut & Smart Layout Shuffle): Fixed photo
+  shuffling so every filled photo slot inside multi-slot decorative and collage
+  frames (including secondary slots and frames with an empty first slot)
+  shuffles independently across the canvas, solo multi-slot frames, and
+  Left/Right page scopes while preserving manual crops and adapting AI face
+  framing to each destination slot's exact aspect ratio.
+* Multi-Slot Context Menu Precision: Restricted per-slot right-click actions
+  (Use as Background, Edit Slot #N Crop, Swap Slot #N With, and Clear Slot #N
+  Photo) to appear only when an inner photo slot is explicitly selected, keeping
+  outer-frame right-click menus clean and unambiguous.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
