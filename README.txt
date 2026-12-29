@@ -1,22 +1,28 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.10.2
+Version: 1.10.3
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.10.2 ]
+[ WHAT'S NEW IN 1.10.3 ]
 --------------------------------------------------------------------------------
-* Multi-Slot Photo Shuffle (S Shortcut & Smart Layout Shuffle): Fixed photo
-  shuffling so every filled photo slot inside multi-slot decorative and collage
-  frames (including secondary slots and frames with an empty first slot)
-  shuffles independently across the canvas, solo multi-slot frames, and
-  Left/Right page scopes while preserving manual crops and adapting AI face
-  framing to each destination slot's exact aspect ratio.
-* Multi-Slot Context Menu Precision: Restricted per-slot right-click actions
-  (Use as Background, Edit Slot #N Crop, Swap Slot #N With, and Clear Slot #N
-  Photo) to appear only when an inner photo slot is explicitly selected, keeping
-  outer-frame right-click menus clean and unambiguous.
+* Direct Canvas Drop into Empty Frames & Multi-Slot Apertures: Drag photos
+  already on the canvas directly over empty photo frames or multi-slot
+  decorative apertures to place them immediately (hold Ctrl to bypass
+  auto-drop), paired with synchronized S swap shortcuts and persistent active
+  slot selection indicators.
+* Minimalist Monochrome Studio UI & Typography Refresh: Redesigned the
+  Workspace, Toolbar, Project Tabs, Welcome Screen, Right Inspector, Filmstrip,
+  Page Navigator, Preview Grid, Drag Previews, and all dialogs in an
+  obsidian-and-graphite monochrome aesthetic with bundled Geist Variable
+  typography, calibrated icon strokes, smooth motion transitions, and crisp 1 px
+  canvas sheet borders.
+* Multi-Slot Swap, Focus Preview Clipping & Toolbar Polish: Fixed photo swapping
+  from canvas photos into multi-slot decorative frames, prevented Focus Layout
+  multi-slot preview clipping, exposed Google Sign-In on the Welcome Screen
+  toolbar, stabilized the updating toolbar button width during downloads, and
+  updated the blocked-device support contact to official email support.
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
