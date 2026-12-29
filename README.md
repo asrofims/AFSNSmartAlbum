@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.10.2-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.10.3-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,10 +25,11 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.10.2
+## Current release highlights — v1.10.3
 
-- **Multi-Slot Photo Shuffle (`S` Shortcut & Smart Layout Shuffle)** — Fixed photo shuffling so every filled photo slot inside multi-slot decorative and collage frames (including secondary slots and frames with an empty first slot) shuffles independently across the canvas, solo multi-slot frames, and Left/Right page scopes while preserving manual crops and adapting AI face framing to each destination slot's exact aspect ratio.
-- **Multi-Slot Context Menu Precision** — Restricted per-slot right-click actions (`Use as Background`, `Edit Slot #N Crop`, `Swap Slot #N With`, and `Clear Slot #N Photo`) to appear only when an inner photo slot is explicitly selected, keeping outer-frame right-click menus clean and unambiguous.
+- **Direct Canvas Drop into Empty Frames & Multi-Slot Apertures** — Drag photos already on the canvas directly over empty photo frames or multi-slot decorative apertures to place them immediately (hold `Ctrl` to bypass auto-drop), paired with synchronized `S` swap shortcuts and persistent active slot selection indicators.
+- **Minimalist Monochrome Studio UI & Typography Refresh** — Redesigned the Workspace, Toolbar, Project Tabs, Welcome Screen, Right Inspector, Filmstrip, Page Navigator, Preview Grid, Drag Previews, and all dialogs in an obsidian-and-graphite monochrome aesthetic with bundled **Geist Variable** typography, calibrated icon strokes, smooth motion transitions, and crisp 1 px canvas sheet borders.
+- **Multi-Slot Swap, Focus Preview Clipping & Toolbar Polish** — Fixed photo swapping from canvas photos into multi-slot decorative frames, prevented Focus Layout multi-slot preview clipping, exposed Google Sign-In on the Welcome Screen toolbar, stabilized the updating toolbar button width during downloads, and updated the blocked-device support contact to official email support.
 
 ## Highlights
 
