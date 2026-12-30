@@ -7,7 +7,7 @@
 
   Design faster with adaptive layouts, precise physical geometry, non-destructive photo cropping, and native high-resolution export—all without sending client photos to the cloud.
 
-  [![Release](https://img.shields.io/badge/Release-v1.10.4-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
+  [![Release](https://img.shields.io/badge/Release-v1.10.5-38bdf8?style=for-the-badge)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows)](https://github.com/asrofims/AFSNSmartAlbum/releases)
   [![Tauri](https://img.shields.io/badge/Tauri-2-FFC131?style=for-the-badge&logo=tauri&logoColor=111827)](https://tauri.app/)
   [![License](https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge)](#license)
@@ -25,10 +25,15 @@
 | Physical units in `mm`, `cm`, `inch`, or `px`, calculated at the configured project DPI. | Built-in presets for Instagram, Facebook, Pinterest, YouTube, TikTok, and LinkedIn. |
 | Full-spread or split-page print export with bleed-aware geometry. | Every post can have an independent width and height within the same project. |
 
-## Current release highlights — v1.10.4
+## Current release highlights — v1.10.5
 
-- **Eliminate Right Inspector Tab Flicker on Element Selection** — Fixed a transition animation bug where switching tabs in the right inspector panel (`Properties`, `Smart Layout`, `Text Styles`, `Assets`, `Layers`) and then clicking any element on the canvas or panel caused the mounted tab pane to restart its fade animation and blink as if reloading.
-- **Uniform Active Link Toggle Styling** — Unified the active `Corner Radius` link toggle button for both photo frames and rectangle shapes with the matte dark graphite active style (`Constrain Proportions`) in `Dimensions & Transform`, including consistent hover, active, and focus-visible feedback.
+- **3-Mode Adaptive Layout Participation (`Active` | `Pin` | `Overlay`)** — Replaced the binary Adaptive Layout exclusion toggle with a clean 3-mode segmented control in the Properties inspector and an `Adaptive Layout` submenu in the canvas context menu.
+- **`Active`** — Participates in Adaptive Layout and Shuffle when unlocked; when locked, automatically acts as a space-reserving fixed obstacle with truthful lock-aware status (`Locked · Reserves space`).
+- **`Pin`** — Keeps a photo or 2D shape in place and reserves its occupied space so other Adaptive Layout photos never overlap it, while remaining manually editable (crop, transform, border, and effects) unless also locked.
+- **`Overlay`** — Ignores Adaptive Layout and Shuffle without reserving space (ideal for logos, watermarks, shapes, stickers, and backdrops).
+- **Minimalist Properties & Layers Polish** — Simplified the Adaptive Layout control into a single compact header row with a matte graphite segmented bar, and added calm monochrome `Pinned` and `Overlay` badges in the Layers panel.
+- **Balanced Mode Obstacle-Aware Spacing, Safe Margins & Resize** — Fixed `Photo Spacing`, `Safe Zone Margins`, and Social Media `Resize & Adapt Layout` in Balanced mode so `Pin` and `Locked Active` frames (including rotated visual bounds and 1-Active + 1-Pinned pairs) are strictly avoided without overlap.
+- **Unified Dark Scrollbars on Windows WebView2** — Removed conflicting `scrollbar-width: thin` and `scrollbar-color` declarations across global and component stylesheets so native bright Windows Fluent scrollbars and arrow buttons no longer override the app's custom sleek dark scrollbars (including the right Properties inspector).
 
 ## Highlights
 
