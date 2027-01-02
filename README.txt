@@ -1,36 +1,25 @@
 ================================================================================
 AFSNSmartAlbum — Professional Photo Album Layout Software
-Version: 1.10.5
+Version: 1.10.6
 Website / Repository: https://github.com/asrofims/AFSNSmartAlbum
 Author: AFSN - Asrofims
 ================================================================================
 
-[ WHAT'S NEW IN 1.10.5 ]
+[ WHAT'S NEW IN 1.10.6 ]
 --------------------------------------------------------------------------------
-* 3-Mode Adaptive Layout Participation (Active | Pin | Overlay): Replaced the
-  binary Adaptive Layout exclusion toggle with a clean 3-mode segmented control
-  in the Properties inspector and an Adaptive Layout submenu in the canvas
-  context menu.
-* Active: Participates in Adaptive Layout and Shuffle when unlocked; when
-  locked, automatically acts as a space-reserving fixed obstacle with truthful
-  lock-aware status (Locked · Reserves space).
-* Pin: Keeps a photo or 2D shape in place and reserves its occupied space so
-  other Adaptive Layout photos never overlap it, while remaining manually
-  editable (crop, transform, border, and effects) unless also locked.
-* Overlay: Ignores Adaptive Layout and Shuffle without reserving space (ideal
-  for logos, watermarks, shapes, stickers, and backdrops).
-* Minimalist Properties & Layers Polish: Simplified the Adaptive Layout control
-  into a single compact header row with a matte graphite segmented bar, and
-  added calm monochrome Pinned and Overlay badges in the Layers panel.
-* Balanced Mode Obstacle-Aware Spacing, Safe Margins & Resize: Fixed Photo
-  Spacing, Safe Zone Margins, and Social Media Resize & Adapt Layout in Balanced
-  mode so Pin and Locked Active frames (including rotated visual bounds and
-  1-Active + 1-Pinned pairs) are strictly avoided without overlap.
-* Unified Dark Scrollbars on Windows WebView2: Removed conflicting
-  scrollbar-width: thin and scrollbar-color declarations across global and
-  component stylesheets so native bright Windows Fluent scrollbars and arrow
-  buttons no longer override the app's custom sleek dark scrollbars (including
-  the right Properties inspector).
+* Dynamic Decorative Frame Category Filters: Replaced the hardcoded shape filter
+  chips in the Assets panel (Decorative Frames) with dynamic category pills
+  generated directly from available catalog categories (All Categories plus
+  cleanly formatted Title Case category names), with automatic fallback to All
+  Categories if a previously selected category is no longer present after
+  catalog refresh.
+* Dedicated Frame Layout Segmented Bar & Scrollable Filter Strips: Separated the
+  All Layouts | 1 Photo | Multi-Photo slot filter into its own uniform segmented
+  bar above the category pill row, eliminating visual confusion between layout
+  and category selections. Added smooth 28px transparent edge fades, mouse-wheel
+  horizontal scrolling, keyboard focus reveal, and calm text-brightening hover
+  feedback across all Assets panel filter strips (Frames, Elements, Icons, and
+  Stock).
 
 [ 1. OVERVIEW ]
 --------------------------------------------------------------------------------
